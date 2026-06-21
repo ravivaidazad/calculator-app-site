@@ -1,59 +1,177 @@
-Offline Scientific Calculator: Support Section and Privacy Policy Document
+html_content = """<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline Scientific Calculator - Support & Privacy Policy</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333333;
+            background-color: #f9f9fa;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        h1 {
+            color: #000000;
+            font-size: 32px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .subtitle {
+            text-align: center;
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #007aff;
+            font-size: 26px;
+            border-bottom: 2px solid #f0f0f5;
+            padding-bottom: 10px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+        h3 {
+            color: #111111;
+            font-size: 20px;
+            margin-top: 30px;
+        }
+        p, li {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        strong {
+            color: #000000;
+        }
+        a {
+            color: #007aff;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .date {
+            font-size: 14px;
+            color: #888888;
+            font-style: italic;
+            margin-bottom: 20px;
+            display: block;
+        }
+        code {
+            background-color: #f4f4f5;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 14px;
+            color: #d63384;
+        }
+    </style>
+</head>
+<body>
 
-Support Section
+    <div class="container">
+        <h1>Offline Scientific Calculator</h1>
+        <div class="subtitle">Symbolic and Numeric Computer Algebra System</div>
 
-Offline Scientific Calculator: Symbolic and Numeric Computer Algebra System 
-Welcome to Offline Scientific Calculator, the tool designed to bring desktop-class mathematical computing right to your fingertips. Whether you are finding the roots of a complex polynomial, plotting trigonometric functions, calculating derivatives or inverting a 5x5 matrix, this guide will walk you through everything you need to know to master the app.
-1. The Interface & Smart Cursor
-Forget the frustration of retyping an entire equation just because of a typo.
-    • The Tappable Cursor: The input display isn't just text; it's fully interactive. Simply tap anywhere on the equation string to drop the | cursor exactly where you want to edit, insert, or delete characters. Tap the far left space to instantly jump back to the beginning.
-    • The Equation Stack: Your last five operations are perfectly preserved above your typing area. If an equation gets too long to read, simply tap it to open a full-screen, scrollable view of the math.
-    • Alpha & Math Modes: Tap the Alpha button to instantly toggle between your standard digits/trigonometry keyboard and the variable/calculus keyboard.
-2. Smart Interactive Graphing
-Our custom rendering engine doesn't just draw lines—it understands the math you are typing.
-    • Plotting: Type any equation (e.g., x^2 - 16) and tap Plot. The graph will automatically scale the Y-axis to perfectly frame your curve.
-    • Drag to Pan: Don't rely on clunky buttons. Just swipe your finger across the graph window to fluidly drag and pan the camera across the mathematical domain in real-time.
-    • Precision Camera Controls: Use the built-in +, -, <, and > buttons in the corner of the graph for exact, incremental zooming and panning.
-    • Trigonometry Intelligence: The moment you plot a trig function (like sin(x)), the engine automatically detects it. The X-axis instantly swaps from standard decimals to a precision π-based layout (e.g., π/2, π) and locks onto the exact 0,0 origin for perfect visual intercepts.
-3. Automated Calculus & Roots
-Access high-level symbolic and numerical computing directly from the Alpha keyboard.
-    • Smart Derivatives (der): The derivative function is overloaded for your convenience.
-        ◦ Symbolic: Type der(x^2) to get the algebraic formula 2*x.
-        ◦ Numerical: Type der(x^2, 3) to instantly calculate the exact slope at x=3.
-    • Definite Integrals (int): Calculate precise areas under the curve. Format your input as int(equation, start, end). Example: int(x^2, 0, 5).
-    • The Polynomial Root Finder (proot): Say goodbye to manual guessing. Type proot(x^2 + 4*x + 4). The engine will automatically scan the hidden curve, utilize Newton's Method, handle complex double-roots, and return a clean array of every X-intercept: [-2].
-4. The Matrix Editor Studio
-Stop trying to cram complex grids into a single line of text. Tap the pink Matrix button to slide up the dedicated Matrix Studio.
-    • Dynamic Scaling: Use the segmented controller at the top to instantly snap your workspace between 2x2, 3x3, 4x4, and 5x5 grids. The UI scales proportionally to give you maximum breathing room.
-    • Algebraic Support: You can input variables, fractions, and formulas directly into the cells.
-    • One-Tap Computations:
-        ◦ Det: Calculates the master Determinant.
-        ◦ Trace: Calculates the sum of the main diagonal.
-        ◦ Inv: Calculates the Inverse Matrix and displays it on your screen.
-        ◦ A*B: Does the matrix multiplication, just enter the matrix 1 and matrix 2 and press A*B and the results are shown in the matrix 1 display. 
-    • Fluid Navigation: Tap any cell to select it, or simply hit Enter to rapidly advance to the next box while typing.
-Tip: To exit the Matrix Editor and return to your standard graphing view, just tap "Done" in the top right corner. Your matrix answers will be safely logged in your main Equation Stack!
-Contact info: If you are experiencing issues or need help with the app, please reach out at raviazadapps@gmail.com
+        <h2 id="support">Support Section</h2>
+        <p>Welcome to Offline Scientific Calculator, the tool designed to bring desktop-class mathematical computing right to your fingertips. Whether you are finding the roots of a complex polynomial, plotting trigonometric functions, calculating derivatives or inverting a 5x5 matrix, this guide will walk you through everything you need to know to master the app.</p>
 
-Privacy Policy Section
-      
-Effective Date: 6/20/2026
-1. Introduction
-Ravinderpal Vaid ("we," "us," or "our") developed the Offline Scientific Calculator app (the "App") as a commercial service. This Privacy Policy is meant to help you understand what data we collect, why we collect it, and what we do with it.
-Because we value your privacy and build our software to respect it, our policy is incredibly simple: We do not collect, store, or share any of your personal data.
-2. Information Collection and Use
-SymbolicCalculator is a completely offline application.
-    • No Personal Data: We do not require you to create an account, log in, or provide any personal information (such as your name, email address, or phone number) to use the App.
-    • Local Processing: All mathematical inputs, equations, matrix data, and graph configurations are processed entirely locally on your Apple device.
-    • No Cloud Storage: We do not transmit, upload, or store your calculations on any external servers or cloud databases. Once you clear the app or delete your history, that data is permanently gone.
-3. Analytics and Tracking
-We do not use any third-party analytics, tracking software, or crash-reporting tools (such as Google Analytics or Firebase) within the App. We do not track how you use the App, how often you open it, or what features you interact with.
-4. Third-Party Services and Advertising
-SymbolicCalculator does not display advertisements, nor does it integrate with any third-party ad networks. We do not sell, rent, or trade any user information because we do not collect any.
-5. Children’s Privacy
-Our App does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. Because our App operates entirely offline and collects no data from any user, children can use the App safely without the risk of their data being gathered.
-6. Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted.
-7. Contact Us
-If you have any questions, suggestions, or concerns about our Privacy Policy please do not hesitate to contact us at raviazadapps@gmail.com
-      
+        <h3>1. The Interface & Smart Cursor</h3>
+        <p>Forget the frustration of retyping an entire equation just because of a typo.</p>
+        <ul>
+            <li><strong>The Tappable Cursor:</strong> The input display isn't just text; it's fully interactive. Simply tap anywhere on the equation string to drop the <code>|</code> cursor exactly where you want to edit, insert, or delete characters. Tap the far left space to instantly jump back to the beginning.</li>
+            <li><strong>The Equation Stack:</strong> Your last five operations are perfectly preserved above your typing area. If an equation gets too long to read, simply tap it to open a full-screen, scrollable view of the math.</li>
+            <li><strong>Alpha & Math Modes:</strong> Tap the Alpha button to instantly toggle between your standard digits/trigonometry keyboard and the variable/calculus keyboard.</li>
+        </ul>
+
+        <h3>2. Smart Interactive Graphing</h3>
+        <p>Our custom rendering engine doesn't just draw lines—it understands the math you are typing.</p>
+        <ul>
+            <li><strong>Plotting:</strong> Type any equation (e.g., <code>x^2 - 16</code>) and tap Plot. The graph will automatically scale the Y-axis to perfectly frame your curve.</li>
+            <li><strong>Drag to Pan:</strong> Don't rely on clunky buttons. Just swipe your finger across the graph window to fluidly drag and pan the camera across the mathematical domain in real-time.</li>
+            <li><strong>Precision Camera Controls:</strong> Use the built-in <code>+</code>, <code>-</code>, <code>&lt;</code>, and <code>&gt;</code> buttons in the corner of the graph for exact, incremental zooming and panning.</li>
+            <li><strong>Trigonometry Intelligence:</strong> The moment you plot a trig function (like <code>sin(x)</code>), the engine automatically detects it. The X-axis instantly swaps from standard decimals to a precision π-based layout (e.g., π/2, π) and locks onto the exact 0,0 origin for perfect visual intercepts.</li>
+        </ul>
+
+        <h3>3. Automated Calculus & Roots</h3>
+        <p>Access high-level symbolic and numerical computing directly from the Alpha keyboard.</p>
+        <ul>
+            <li><strong>Smart Derivatives (der):</strong> The derivative function is overloaded for your convenience.
+                <ul>
+                    <li><em>Symbolic:</em> Type <code>der(x^2)</code> to get the algebraic formula <code>2*x</code>.</li>
+                    <li><em>Numerical:</em> Type <code>der(x^2, 3)</code> to instantly calculate the exact slope at x=3.</li>
+                </ul>
+            </li>
+            <li><strong>Definite Integrals (int):</strong> Calculate precise areas under the curve. Format your input as <code>int(equation, start, end)</code>. Example: <code>int(x^2, 0, 5)</code>.</li>
+            <li><strong>The Polynomial Root Finder (proot):</strong> Say goodbye to manual guessing. Type <code>proot(x^2 + 4*x + 4)</code>. The engine will automatically scan the hidden curve, utilize Newton's Method, handle complex double-roots, and return a clean array of every X-intercept: <code>[-2]</code>.</li>
+        </ul>
+
+        <h3>4. The Matrix Editor Studio</h3>
+        <p>Stop trying to cram complex grids into a single line of text. Tap the pink <strong>Matrix</strong> button to slide up the dedicated Matrix Studio.</p>
+        <ul>
+            <li><strong>Dynamic Scaling:</strong> Use the segmented controller at the top to instantly snap your workspace between 2x2, 3x3, 4x4, and 5x5 grids. The UI scales proportionally to give you maximum breathing room.</li>
+            <li><strong>Algebraic Support:</strong> You can input variables, fractions, and formulas directly into the cells.</li>
+            <li><strong>One-Tap Computations:</strong>
+                <ul>
+                    <li><strong>Det:</strong> Calculates the master Determinant.</li>
+                    <li><strong>Trace:</strong> Calculates the sum of the main diagonal.</li>
+                    <li><strong>Inv:</strong> Calculates the Inverse Matrix and displays it on your screen.</li>
+                    <li><strong>A*B:</strong> Does the matrix multiplication, just enter the matrix 1 and matrix 2 and press A*B and the results are shown in the matrix 1 display.</li>
+                </ul>
+            </li>
+            <li><strong>Fluid Navigation:</strong> Tap any cell to select it, or simply hit Enter to rapidly advance to the next box while typing.</li>
+        </ul>
+        <p><em>Tip:</em> To exit the Matrix Editor and return to your standard graphing view, just tap "Done" in the top right corner. Your matrix answers will be safely logged in your main Equation Stack!</p>
+        
+        <p><strong>Contact info:</strong> If you are experiencing issues or need help with the app, please reach out at <a href="mailto:raviazadapps@gmail.com">raviazadapps@gmail.com</a></p>
+
+        <h2 id="privacy">Privacy Policy Section</h2>
+        <span class="date">Effective Date: 6/20/2026</span>
+
+        <h3>1. Introduction</h3>
+        <p>Ravinderpal Vaid ("we," "us," or "our") developed the Offline Scientific Calculator app (the "App") as a commercial service. This Privacy Policy is meant to help you understand what data we collect, why we collect it, and what we do with it.</p>
+        <p>Because we value your privacy and build our software to respect it, our policy is incredibly simple: We do not collect, store, or share any of your personal data.</p>
+
+        <h3>2. Information Collection and Use</h3>
+        <p>SymbolicCalculator is a completely offline application.</p>
+        <ul>
+            <li><strong>No Personal Data:</strong> We do not require you to create an account, log in, or provide any personal information (such as your name, email address, or phone number) to use the App.</li>
+            <li><strong>Local Processing:</strong> All mathematical inputs, equations, matrix data, and graph configurations are processed entirely locally on your Apple device.</li>
+            <li><strong>No Cloud Storage:</strong> We do not transmit, upload, or store your calculations on any external servers or cloud databases. Once you clear the app or delete your history, that data is permanently gone.</li>
+        </ul>
+
+        <h3>3. Analytics and Tracking</h3>
+        <p>We do not use any third-party analytics, tracking software, or crash-reporting tools (such as Google Analytics or Firebase) within the App. We do not track how you use the App, how often you open it, or what features you interact with.</p>
+
+        <h3>4. Third-Party Services and Advertising</h3>
+        <p>SymbolicCalculator does not display advertisements, nor does it integrate with any third-party ad networks. We do not sell, rent, or trade any user information because we do not collect any.</p>
+
+        <h3>5. Children’s Privacy</h3>
+        <p>Our App does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. Because our App operates entirely offline and collects no data from any user, children can use the App safely without the risk of their data being gathered.</p>
+
+        <h3>6. Changes to This Privacy Policy</h3>
+        <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted.</p>
+
+        <h3>7. Contact Us</h3>
+        <p>If you have any questions, suggestions, or concerns about our Privacy Policy please do not hesitate to contact us at <a href="mailto:raviazadapps@gmail.com">raviazadapps@gmail.com</a></p>
+    </div>
+
+</body>
+</html>
